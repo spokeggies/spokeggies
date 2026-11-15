@@ -6,7 +6,7 @@
  　　　　　　₊　‹ the role of villain?</font>
        
       
-  ㅤㅤㅤskin  ㅤㅤㅤㅤ commsㅤㅤㅤㅤㅤㅤopen!
+  ㅤㅤㅤpony  ㅤㅤㅤㅤ commsㅤㅤㅤㅤㅤㅤopen
 
   <a href="">
   <img src="https://files.catbox.moe/xtnh0k.png" width="100%" />
