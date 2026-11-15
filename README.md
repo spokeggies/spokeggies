@@ -6,14 +6,13 @@
  　　　　　　₊　‹ the role of villain?</font>
        
       
-  ㅤㅤㅤlink ㅤㅤㅤㅤ linkㅤㅤㅤㅤㅤㅤlink
+  ㅤㅤㅤskin  ㅤㅤㅤㅤ commsㅤㅤㅤㅤㅤㅤopen!
 
   <a href="">
   <img src="https://files.catbox.moe/xtnh0k.png" width="100%" />
 </a>
 
 
-IMWORKING ON THISIS
   
 ### ྀ   .  ㅤㅤ   ◌  𝅄  an alliance, between 2 friends ㅤㅤㅤ   .   
 
