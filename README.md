@@ -28,7 +28,7 @@
    
    .     ໒     <3ㅤㅤㅤㅤ**w**2**i** , I**a**m **v**e**r**y **o**f**t**en o**ff**tab/**b**usy
 
-   ㅤㅤㅤㅤㅤㅤ**S**I**G**N **M**Y **A**T**A** !! <3
+   ㅤㅤㅤㅤㅤㅤ**S**I**G**N **M**Y **A**T**A** !! 
 
   <a href="">
   <img src="https://files.catbox.moe/qfq96u.gif" width="100%" />
