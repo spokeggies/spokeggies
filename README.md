@@ -1,20 +1,20 @@
   <a href="">
-  <img src="https://files.catbox.moe/ihibpz.png" width="100%" />
+          <img src="https://files.catbox.moe/78xzy3.png" width="95%" />
 </a>
 
-<font color="#825548">𝜗 why is it that some were given
- 　　　　　　₊　‹ the role of villain?</font>
+<font color="#825548">𝜗 i need someone meaningless
+ 　　　　　　₊　‹ to justify my existence </font>
        
       
-  ㅤㅤㅤpony  ㅤㅤㅤㅤ commsㅤㅤㅤㅤㅤㅤopen
+  ㅤㅤㅤpony  ㅤㅤㅤ commsㅤㅤㅤㅤㅤopen
 
   <a href="">
-  <img src="https://files.catbox.moe/xtnh0k.png" width="100%" />
+  <img src="https://files.catbox.moe/u2p9id.png" width="95%" />
 </a>
 
 
   
-### ྀ   .  ㅤㅤ   ◌  𝅄  an alliance, between 2 friends ㅤㅤㅤ   .   
+### ྀ   .  ㅤㅤ   ◌  𝅄  i exploited a friendship i had build over years ㅤㅤㅤ   .   
 
   <a href="">
   <img src="https://files.catbox.moe/qfq96u.gif" width="100%" />
@@ -22,13 +22,13 @@
 
    .     ໒     <3     c**h** al**w**ays en**c**+fre**e**ly o**n**ly w**h**en **i**t**s** **o**n **m**y n**a**me! fr**i**ends **r** e**x**luded 
 
-   ㅤㅤㅤㅤㅤ p**l**e**a**se **g**i**f**t **m**e **sp**oke/**ja**matop s**k**in **o**r s**k**in t**r**ade **wi**th m**e** o**n** m**y** di**sc**ord! ( @spokeggies ) **d**m m**e** r**i**ght **a**way o**k**?
+   ㅤㅤㅤㅤㅤ p**l**e**a**se **g**i**f**t **m**e **sp**oke/**ja**matop s**k**in **o**r s**k**in t**r**ade **wi**th m**e** o**n** m**y** di**sc**ord! ( @spokeggies ) DM ME FREELY!
    
    ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ🌈ㅤㅤㅤㅤㅤㅤㅤㅤㅤ
    
-   .     ໒     <3ㅤㅤㅤㅤ**w**2**i** , I**a**m **v**e**r**y **o**f**t**en o**ff**tab/**b**usy
+   .     ໒     <3ㅤㅤㅤㅤw2i , I'm mostly offtab or busy in general
 
-   ㅤㅤㅤㅤㅤㅤ**S**I**G**N **M**Y **A**T**A** !! 
+   ㅤㅤㅤㅤㅤㅤFEEL FREE TO SIGN MY STRAWP OR ATA 
 
   <a href="">
   <img src="https://files.catbox.moe/qfq96u.gif" width="100%" />
