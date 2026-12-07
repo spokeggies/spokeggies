@@ -6,7 +6,7 @@
  　　　　　　₊　‹ to justify my existence </font>
        
       
-  ㅤㅤㅤpony  ㅤㅤㅤ commsㅤㅤㅤㅤㅤopen
+  ㅤㅤㅤ**pony  ㅤㅤㅤ commsㅤㅤㅤㅤㅤopen**
 
   <a href="">
   <img src="https://files.catbox.moe/u2p9id.png" width="95%" />
@@ -24,7 +24,7 @@
 
    ㅤㅤㅤㅤㅤ p**l**e**a**se **g**i**f**t **m**e **sp**oke/**ja**matop s**k**in **o**r s**k**in t**r**ade **wi**th m**e** o**n** m**y** di**sc**ord! ( @spokeggies ) DM ME FREELY!
    
-   ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ🌈ㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+   ㅤㅤㅤㅤㅤㅤㅤㅤㅤ🌈⚡ㅤㅤㅤㅤㅤㅤㅤㅤㅤ
    
    .     ໒     <3ㅤㅤㅤㅤw2i , I'm mostly offtab or busy in general
 
