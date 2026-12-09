@@ -30,7 +30,3 @@
    .     ໒     <3ㅤㅤㅤㅤw2i , I'm mostly offtab or busy in general
 
    ㅤㅤㅤㅤㅤㅤFEEL FREE TO SIGN MY STRAWP OR ATA 
-
-  <a href="">
-  <img src="https://files.catbox.moe/qfq96u.gif" width="100%" />
-</a>
