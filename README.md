@@ -7,6 +7,7 @@
        
       
   ㅤㅤㅤ**pony  ㅤㅤㅤ commsㅤㅤㅤㅤㅤopen**
+          for nitro/2 prof decor/t2+
 
   <a href="">
   <img src="https://files.catbox.moe/u2p9id.png" width="95%" />
