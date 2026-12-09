@@ -7,7 +7,7 @@
        
       
   ㅤㅤㅤ**pony  ㅤㅤㅤ commsㅤㅤㅤㅤㅤopen**
-  ㅤㅤㅤㅤㅤㅤㅤㅤfor nitro/2 prof decor/t2+
+  ㅤㅤㅤㅤㅤㅤfor nitro/2 profile decor/t2+
 
   <a href="">
   <img src="https://files.catbox.moe/u2p9id.png" width="95%" />
